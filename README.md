@@ -47,7 +47,7 @@ This project is licensed under the [MIT](https://opensource.org/licenses/MIT) li
 ## Links
 
 - Live site: [https://placeholdr.rayluna.app/](https://placeholdr.rayluna.app/)
-- Backup: [https://placeholdr.leon-luna-ray.workers.dev/](https://placeholdr.leon-luna-ray.workers.dev/)
+- Backup: [https://placeholdr.rayluna.workers.dev/](https://placeholdr.rayluna.workers.dev/)
 - Repo: [https://github.com/leon-luna-ray/placeholdr/](https://github.com/leon-luna-ray/placeholdr/)
 
 ## Contact
