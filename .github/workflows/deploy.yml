@@ -27,5 +27,7 @@ jobs:
           command: deploy
           secrets: |
             UNSPLASH_ACCESS_KEY
+            LOREM_API_KEY
         env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+          LOREM_API_KEY: ${{ secrets.LOREM_API_KEY }}

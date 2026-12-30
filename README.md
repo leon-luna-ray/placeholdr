@@ -14,7 +14,7 @@ A dashboard of placeholder content for filling blank CMS pages during developmen
 
 ## Features
 
-- **Lorem ipsum:** generate a heading, a sentence, or 1–20 paragraphs. **Copy** puts the text on your clipboard and generates fresh text for the next copy.
+- **Lorem ipsum:** generate a heading, a sentence, or 1–20 paragraphs. **Copy** puts the text on your clipboard and generates fresh text for the next copy. Text comes from the [Elixir Ipsum](https://ipsum.rayluna.app/) API, with a built-in generator as backup.
 - **Images:** a grid of random Unsplash photos. Filter by orientation, or **Shuffle** for a new set.
 - **Search:** find specific images when the random set doesn't fit.
 - **Downloads:** hover over an image to save it at 640px, 1280px, 1920px, or original size.
@@ -32,6 +32,11 @@ You need [pnpm](https://pnpm.io/installation) and the Node version in `.nvmrc`.
    pnpm install
    pnpm dev
    ```
+
+Two more settings are optional in `.env`:
+
+- `LOREM_API_URL`: the address of a local copy of the lorem ipsum API.
+- `LOREM_API_KEY`: gives a higher rate limit on that API. It must match the key for `placeholdr` in the API's `TRUSTED_CLIENTS`. The deploy needs it as a GitHub Actions secret.
 
 ## Technologies
 
