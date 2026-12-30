@@ -1,4 +1,5 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
+import { getLorem, wakeLorem } from '@/api/lorem';
 import { generate } from '@/lib/lorem';
 import useStoredState from '@/lib/useStoredState';
 import Icon from '@/components/Icon';
@@ -16,7 +17,20 @@ const LoremPanel = () => {
   const [text, setText] = useState(() => generate(type, count));
   const [copied, setCopied] = useState(false);
 
-  const regenerate = (nextType = type, nextCount = count) => setText(generate(nextType, nextCount));
+  const pending = useRef(null);
+
+  useEffect(() => {
+    wakeLorem();
+    return () => pending.current?.abort();
+  }, []);
+
+  const regenerate = async (nextType = type, nextCount = count) => {
+    pending.current?.abort();
+    const request = new AbortController();
+    pending.current = request;
+    const nextText = await getLorem(nextType, nextCount, request.signal);
+    if (!request.signal.aborted) setText(nextText);
+  };
 
   const onTypeChange = (e) => {
     setType(e.target.value);
