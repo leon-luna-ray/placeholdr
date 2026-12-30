@@ -33,10 +33,10 @@ You need [pnpm](https://pnpm.io/installation) and the Node version in `.nvmrc`.
    pnpm dev
    ```
 
-Two more settings are optional in `.env`:
+The lorem ipsum API has two settings in `.env`. Without them, the app uses its built-in generator or the public rate limit.
 
-- `LOREM_API_URL`: the address of a local copy of the lorem ipsum API.
-- `LOREM_API_KEY`: gives a higher rate limit on that API. It must match the key for `placeholdr` in the API's `TRUSTED_CLIENTS`. The deploy needs it as a GitHub Actions secret.
+- `LOREM_API_URL`: the address of the API. `.env.example` has the live one. For production it is set in `.github/workflows/deploy.yml`.
+- `LOREM_API_KEY`: optional, gives a higher rate limit. It must match the key for `placeholdr` in the API's `TRUSTED_CLIENTS`. The deploy needs it as a GitHub Actions secret.
 
 ## Technologies
 

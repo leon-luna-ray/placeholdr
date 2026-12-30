@@ -6,7 +6,7 @@ export default defineConfig(({ mode }) => {
   // Dev-only stand-in for worker/index.js
   const {
     UNSPLASH_ACCESS_KEY,
-    LOREM_API_URL = 'https://ipsum.rayluna.app',
+    LOREM_API_URL,
     LOREM_API_KEY,
   } = loadEnv(mode, process.cwd(), '');
 

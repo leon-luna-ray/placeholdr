@@ -28,6 +28,9 @@ jobs:
           secrets: |
             UNSPLASH_ACCESS_KEY
             LOREM_API_KEY
+          vars: |
+            LOREM_API_URL
         env:
           UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           LOREM_API_KEY: ${{ secrets.LOREM_API_KEY }}
+          LOREM_API_URL: https://ipsum.rayluna.app
